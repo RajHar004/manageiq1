@@ -1,3 +1,25 @@
-/*
- * PLEASE DO NOT DELETE THIS FILE
- */
+.login-pf body  
+
+{  
+
+   background-color: #03030300 !important;  
+
+   background-size: auto;  
+
+}  
+
+.about-modal .bx--modal-container {  
+
+background-color: #525252 !important;  
+
+}  
+
+.bx--number__controls  
+
+{  
+
+display: none !important; 
+
+ }    
+ 
+

@@ -1,8 +1,8 @@
 en:
   product:
-    name: ManageIQ
-    name_full: ManageIQ
-    copyright: "Copyright (c) 2014-present ManageIQ Authors."
+    name: XaasIO
+    name_full: XaasIO
+    copyright: "Copyright (c) 2025 XaasIO."
   activerecord:
     attributes:
       ems_cloud:
